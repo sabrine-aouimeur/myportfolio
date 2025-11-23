@@ -1,0 +1,71 @@
+.experience {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, rgba(26, 31, 58, 0.3) 0%, var(--surface) 100%);
+}
+
+.experience-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline {
+  margin-top: 3rem;
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timeline-marker {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 5px;
+  margin-right: 2rem;
+}
+
+.timeline-content {
+  border-left: 3px solid;
+  padding-left: 2rem;
+  padding-bottom: 1rem;
+}
+
+.timeline-year {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content h3 {
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+}
+
+.timeline-company {
+  font-size: 0.95rem;
+  opacity: 0.7;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-description {
+  opacity: 0.8;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 3rem 1rem;
+  }
+
+  .timeline-marker {
+    margin-right: 1.5rem;
+  }
+
+  .timeline-content {
+    padding-left: 1.5rem;
+  }
+}

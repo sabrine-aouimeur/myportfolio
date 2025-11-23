@@ -1,0 +1,82 @@
+.about {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, rgba(255, 245, 248, 0.5) 0%, rgba(245, 233, 255, 0.5) 100%);
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 300;
+  margin-bottom: 3rem;
+  text-align: center;
+  color: #333;
+}
+
+/* New layout for direct text display without card wrapper */
+.about-content-simple {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-text-direct {
+  line-height: 1.9;
+}
+
+.about-text-direct p {
+  color: #555;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.about-text-direct .highlight {
+  color: #ff8fcb;
+  font-weight: 500;
+}
+
+.about-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 20px;
+  border: 3px solid rgba(255, 183, 221, 0.3);
+  box-shadow: 0 15px 40px rgba(255, 143, 203, 0.15);
+  transition: all 0.4s ease;
+}
+
+.about-image img:hover {
+  border-color: rgba(255, 143, 203, 0.6);
+  box-shadow: 0 20px 50px rgba(255, 143, 203, 0.25);
+  transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 3rem 1rem;
+  }
+
+  .about-content-simple {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .about-image img {
+    max-width: 100%;
+  }
+}
